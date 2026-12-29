@@ -1,0 +1,53 @@
+[
+  {
+    "id": "E1",
+    "text": "السلام عليكم، عقد التشغيل قيمته 5 مليون وطرحناه في مارس 2026، ونبي نزيد الكميات الموجودة بـ 700 ألف. يمشي؟",
+    "right": {
+      "change": "increase_existing",
+      "contract_value_sar": 5000000,
+      "amount_sar": 700000,
+      "tender_month": "2026-03"
+    }
+  },
+  {
+    "id": "E2",
+    "text": "منافسه بنطرحها 1 فبراير 2027 بقيمة 5 ملايين، لو احتجنا بعدين نزيد البنود الحاليه 700 الف وش المطلوب",
+    "right": {
+      "change": "increase_existing",
+      "contract_value_sar": 5000000,
+      "amount_sar": 700000,
+      "tender_month": "2027-02"
+    }
+  },
+  {
+    "id": "E3",
+    "text": "المقاول طالب تمديد 60 يوم لأن موقع العمل ما تسلمه منا إلا متأخر، المنافسة مطروحة بتاريخ 10/5/2025",
+    "right": {
+      "change": "extension",
+      "contract_value_sar": null,
+      "amount_sar": null,
+      "tender_month": "2025-05",
+      "delay_reason": "agency_or_emergency"
+    }
+  },
+  {
+    "id": "E4",
+    "text": "ابي اضيف بند تدريب جديد ب 200 الف على العقد",
+    "right": {
+      "change": "new_items",
+      "contract_value_sar": null,
+      "amount_sar": 200000,
+      "tender_month": null
+    }
+  },
+  {
+    "id": "E5",
+    "text": "contract 2M SAR, tender announced 15 Feb 2027. client wants a new dashboard module that was never in the scope, +250k. ok or not??",
+    "right": {
+      "change": "new_items",
+      "contract_value_sar": 2000000,
+      "amount_sar": 250000,
+      "tender_month": "2027-02"
+    }
+  }
+]
